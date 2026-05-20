@@ -1,0 +1,3 @@
+
+google-adk==1.33.0
+python-dotenv==1.2.2
